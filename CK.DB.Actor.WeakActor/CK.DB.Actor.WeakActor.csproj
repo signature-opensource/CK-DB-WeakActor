@@ -3,9 +3,9 @@
     <TargetFramework>net10.0</TargetFramework>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="CK.DB.Auth" Version="31.0.0-0.uc.4.ci.155" />
-    <PackageReference Include="CK.IO.Authentication.Weak" Version="3.0.0-0.uc.4.ci.143" />
-    <PackageReference Include="CK.SqlServer.Setup.Model" Version="37.0.0-0.uc.4.ci.87" />
+    <PackageReference Include="CK.DB.Auth" Version="31.0.0-0.uc.4.ci.156" />
+    <PackageReference Include="CK.IO.Authentication.Weak" Version="3.0.0-0.uc.4.ci.144" />
+    <PackageReference Include="CK.SqlServer.Setup.Model" Version="37.0.0-0.uc.4.ci.88" />
   </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Include="**\*.sql;**\*.tql;**\*.y4" />
